@@ -1,3 +1,5 @@
+> Publicado y mantenido por [omaligam](https://github.com/omaligam). Versión renombrada: origen y licencia en [ORIGEN.md](ORIGEN.md).
+
 # caveman
 
 Talk like smart caveman. Same brain, fewer tokens.
